@@ -19,6 +19,8 @@ Empezaremos mostrando cada una de las etapas diseñadas:
 
 ## Conversor
 
+PDF del esquematico del proyecto
+
 Tras realizar cada una de las etapas mencionadas anteirormente se procede a realizar el circuito impreso PCB, con sus determinados oricifios, empaquetados y footpŕints. En la siguiente imagen se presenta el diseño final de la tarjeta.
 
 ![Circuito Impreso](https://github.com/eayaras/Proyecto/blob/master/CIrcuitoIMpreso.png)
@@ -32,3 +34,5 @@ y la capa inferior:
 ![Capa Inferior](https://github.com/eayaras/Proyecto/blob/master/CApainferior.png)
 
 Por ultimo el moodelo 3D:
+
+
