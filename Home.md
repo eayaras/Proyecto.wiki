@@ -15,6 +15,8 @@ Aquí abría una wiki, pero como no se meter imagenes no hay wiki :'c
 
 # Esquematico
 
+![](https://github.com/eayaras/Proyecto/blob/master/Esquema%20general.jpg)
+
 # Montaje 
 
 # Pruebas Finales
