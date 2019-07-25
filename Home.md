@@ -13,7 +13,7 @@ Aquí abría una wiki, pero como no se meter imagenes no hay wiki :'c
 
 # Descripción del Prototipo
 
-# Simulaciones
+# Esquematico
 
 # Montaje 
 
