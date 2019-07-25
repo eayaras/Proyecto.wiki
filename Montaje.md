@@ -1,1 +1,1 @@
-# Montaje 
+La tarjeta se imprimio con la empresa [PCB gogo](https://www.pcbgogo.com/pcb-board-quote.html), los componentes fueron comprados en [Digi-Key](https://www.digikey.com/), la tarjeta final se muestra acontinuación:
