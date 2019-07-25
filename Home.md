@@ -13,15 +13,8 @@ En el actual documento se presenta el desarrollo de una tarjeta embebida, la cua
 
 
 * [Componentes](https://github.com/eayaras/Proyecto/wiki/Componentes)
-# Componentes
-
-# Descripción del Prototipo
-
-# Esquematico
-
-![](https://github.com/eayaras/Proyecto/blob/master/Esquema%20general.jpg)
-
-# Montaje 
-
-# Pruebas Finales
+* [Descripción de la tarjeta embebida](https://github.com/eayaras/Proyecto/wiki/Descripci%C3%B3n-de-la-tarjeta-embebida)
+* [Diseño PCB](https://github.com/eayaras/Proyecto/wiki/Esquematico)
+* [Montaje](https://github.com/eayaras/Proyecto/wiki/Montaje)
+* [Pruebas Finales](https://github.com/eayaras/Proyecto/wiki/Pruebas-Finales)
 
