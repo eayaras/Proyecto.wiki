@@ -14,7 +14,7 @@ En este repositorio se presenta el desarrollo de una tarjeta embebida, la cual s
 
 * [Componentes](https://github.com/eayaras/Proyecto/wiki/Componentes)
 * [Descripción de la tarjeta embebida](https://github.com/eayaras/Proyecto/wiki/Descripci%C3%B3n-de-la-tarjeta-embebida)
-* [Diseño PCB](https://github.com/eayaras/Proyecto/wiki/Esquematico)
+* [Diseño PCB](https://github.com/eayaras/Proyecto/wiki/Dise%C3%B1o-PCB)
 * [Montaje](https://github.com/eayaras/Proyecto/wiki/Montaje)
 * [Pruebas Finales](https://github.com/eayaras/Proyecto/wiki/Pruebas-Finales)
 
