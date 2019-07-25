@@ -21,14 +21,14 @@ Empezaremos mostrando cada una de las etapas diseñadas:
 
 Tras realizar cada una de las etapas mencionadas anteirormente se procede a realizar el circuito impreso PCB, con sus determinados oricifios, empaquetados y footpŕints. En la siguiente imagen se presenta el diseño final de la tarjeta.
 
-![https://github.com/eayaras/Proyecto/blob/master/CIrcuitoIMpreso.png](Circuito Impreso)
+![Circuito Impreso](https://github.com/eayaras/Proyecto/blob/master/CIrcuitoIMpreso.png)
 
 A continuación se muestra la capa superior de la tarjeta:
 
-![https://github.com/eayaras/Proyecto/blob/master/capasuperior.png](Capa Superior)
+![Capa Superior](https://github.com/eayaras/Proyecto/blob/master/capasuperior.png)
 
 y la capa inferior:
 
-![https://github.com/eayaras/Proyecto/blob/master/CApainferior.png](Capa Inferior)
+![Capa Inferior](https://github.com/eayaras/Proyecto/blob/master/CApainferior.png)
 
 Por ultimo el moodelo 3D:
