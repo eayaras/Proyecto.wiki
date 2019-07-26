@@ -42,6 +42,7 @@ a continuación el archivo usado
 
 El segundo archivo, se trata de un script: script_programa.sh, el cual tiene la función de manejar el reset y los boot0 y boot1 del STM32F412, a continuación se muestra el script.
 
+![](https://github.com/eayaras/Proyecto/blob/master/script_programa.PNG)
 
 
 estos archivos deben estar dentro de la omega 
