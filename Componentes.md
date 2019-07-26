@@ -6,6 +6,8 @@ Para la rezalización de la tarjeta embebida se utilizaron principalmente los di
 
 * **Microcontrolador:**  Se uso microchip [STM32F412RETX](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F412RET6TR/497-19350-1-ND/10063375) como microcontrolador, en el hipervinculo se puede encotrar las caracteristícas del componente.
 
+![](https://github.com/eayaras/Proyecto/blob/master/stm.jpg)
+
 
 * **Conversor:** Como conversor se uso el componente [ADS1292](https://www.digikey.com/product-detail/en/texas-instruments/ADS1292IPBS/296-30137-5-ND/2809507), en el hipervinculo se encuentran las caracteristicas del mismo.
 
