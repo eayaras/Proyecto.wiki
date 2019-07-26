@@ -15,7 +15,16 @@ cd /usr/share/openocd/scripts/target
 cp stm32f4x.cfg stm32f446.cfg
 vi stm32f446.cfg
 
-Finalmente se  comprueba que el microcontrolador esta funcionando, esto se realiza por meido de un blinnk que es programado a traves de chibios .
+Finalmente se  comprueba que el microcontrolador esta funcionando, esto se realiza por meido de un blinnk que es programado a traves de chibios . para esto descargamos la carpeta que se encuentra en :
+
+
+
+al tener descargada esta carpeta buscamos un demo que coincida con nuestro nmicroporcesador
+
+en nuestro caso ChibiOS_19.1.0\demos\STM32\RT-STM32F411RE-NUCLEO64
+
+ editamos el archivo main.c
+
 
 
 Luego, se procede a verificar la conexión con el modulo bbluetooth por emdio de comunicación serial 
