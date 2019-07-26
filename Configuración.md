@@ -38,23 +38,6 @@ parar programar el micro con los archivos creados creamos un archivo onion.cfg e
 
 a continuación el archivo usado
 
-source [find interface/sysfsgpio-onion.cfg]
-set WORKAREASIZE 0x10000
-transport select "jtag"
-
-source [find target/stm32f446.cfg]
-reset_config  trst_only 
-
-init
-reset halt
-
-wait_halt
-sleep 1
-#flash  write_image erase  io.elf 0x08000000 
-program io.elf verify reset
-reset halt
-reset run
-shutdown
 
 El segundo archivo, se trata de un script: script_programa.sh, el cual tiene la función de manejar el reset y los boot0 y boot1 del STM32F412, a continuación se muestra el script.
 
