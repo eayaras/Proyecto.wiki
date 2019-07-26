@@ -6,6 +6,8 @@ La tarjeta se imprimio con la empresa [PCB gogo](https://www.pcbgogo.com/pcb-boa
 
 Luego de tener la tarjeta se procedio a soldar los componentes con estaño y cautín convencionales, teniendo especial cuidado con los chips, ya que estos pueden llegar a dañarse por estatica, finalmente en la siguiente imagen se muestra la tarjeta embebida que se diseño:
 
+![](https://github.com/eayaras/Proyecto/blob/master/final.jpeg)
+
 
 
 Se presentaron inconvenientes con el footprint de conversor ads1292 ya que no tenía la misma huella que el compomenente que se compro, por lo cual se recomienda usar las librerías ofertas en la pagina o realizar el diseño del footpront de acuerdo a las dimensiones mostradas en el datasheet de cada componente.
