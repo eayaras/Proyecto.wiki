@@ -33,6 +33,6 @@ y la capa inferior:
 
 ![Capa Inferior](https://github.com/eayaras/Proyecto/blob/master/CApainferior.png)
 
-Por ultimo el moodelo 3D:
+
 
 
