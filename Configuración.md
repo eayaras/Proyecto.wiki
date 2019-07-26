@@ -56,4 +56,3 @@ ejecutados el script
 cd /root
 ./script_programa.sh
 
-Luego, se procede a verificar la conexión con el modulo bbluetooth por emdio de comunicación serial 
