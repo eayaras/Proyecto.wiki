@@ -3,7 +3,7 @@ Para la rezalización de la tarjeta embebida se utilizaron principalmente los di
 
 * **Procesador:**  Como procesador se implemento la tarjeta [OMEGA 2S](https://docs.onion.io/omega2-docs/first-time-setup.html).
 
-![](https://github.com/eayaras/Proyecto/blob/master/omega_opt.jpg)
+![](https://github.com/eayaras/Proyecto/blob/master/omega_opt(1).jpg)
 
 * **Microcontrolador:**  Se uso microchip [STM32F412RETX](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F412RET6TR/497-19350-1-ND/10063375) como microcontrolador, en el hipervinculo se puede encotrar las caracteristícas del componente.
 
