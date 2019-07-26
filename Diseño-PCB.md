@@ -20,6 +20,18 @@ Empezaremos mostrando cada una de las etapas diseñadas:
 ## Conversor
 ![](https://github.com/eayaras/Proyecto/blob/master/mod_ads.png)
 
+visión 3D parte superior
+
+![](https://github.com/eayaras/Proyecto/blob/master/emb_3D.png)
+
+visión 3D parte inferior
+
+![](https://github.com/eayaras/Proyecto/blob/master/emb_3D2.png)
+
+PDF esquemático
+
+![]https://github.com/eayaras/Proyecto/blob/master/Embebidos_2019.pdf
+
 
 Tras realizar cada una de las etapas mencionadas anteirormente se procede a realizar el circuito impreso PCB, con sus determinados oricifios, empaquetados y footpŕints. En la siguiente imagen se presenta el diseño final de la tarjeta.
 
