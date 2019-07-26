@@ -1,5 +1,5 @@
 
-# INSTALANDO OPENOCD SOBRE ONION-OMEGA2
+## INSTALANDO OPENOCD SOBRE ONION-OMEGA2
 
 Para programar el micro STM32F44Z6 es necesario contar con la cadena de herramientas para usar el protocolo JTAG, en este caso se utilizó el programa OPENOCD.
 
@@ -40,7 +40,7 @@ En el menu de configuración se debe navegar, primero hasta la sección "Utiliti
 make
 
 
-# ENVIO DE LOS ARCHIVOS OPENOCD A LA ONION PARA INSTALARLOS
+## ENVIO DE LOS ARCHIVOS OPENOCD A LA ONION PARA INSTALARLOS
 
 Dado que el sistema embebido Onion-Omega2 utiliza OpenWrt, es posible enviar los progrmas en archivos .ipk para su instalación con ayuda del comando "opkg". dicho esto, se procede a enviar el archivo .ipk del openocd, para ello lo ubicamos con el comando:
 
