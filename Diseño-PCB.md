@@ -19,8 +19,8 @@ Empezaremos mostrando cada una de las etapas diseñadas:
 ![](https://github.com/eayaras/Proyecto/blob/master/mod_bluetooth.png)
 ## Conversor
 ![](https://github.com/eayaras/Proyecto/blob/master/mod_ads.png)
-PDF del esquematico del proyecto
-![]https://github.com/eayaras/Proyecto/blob/master/Embebidos_2019.pdf
+
+
 Tras realizar cada una de las etapas mencionadas anteirormente se procede a realizar el circuito impreso PCB, con sus determinados oricifios, empaquetados y footpŕints. En la siguiente imagen se presenta el diseño final de la tarjeta.
 
 ![Circuito Impreso](https://github.com/eayaras/Proyecto/blob/master/CIrcuitoIMpreso.png)
