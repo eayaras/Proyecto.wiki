@@ -25,7 +25,8 @@ en nuestro caso ChibiOS_19.1.0\demos\STM32\RT-STM32F411RE-NUCLEO64
 
  editamos el archivo main.c
 
-[blink main.c]https://github.com/eayaras/Proyecto/blob/master/mainc.PNG
+![](https://github.com/eayaras/Proyecto/blob/master/mainc.PNG)
+
 
 realizamos un make dentro del directorio ChibiOS_19.1.0\demos\STM32\RT-STM32F411RE-NUCLEO64
 
